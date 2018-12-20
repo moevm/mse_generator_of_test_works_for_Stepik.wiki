@@ -9,16 +9,20 @@
 ## Примеры работы
 
 - Авторизация
+
 ![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshots/main.png)
 
 - Выбор курса для работы
+
 ![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshots/course_select_1.png)
 ![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshots/course_select_2.png)
 
 - Настройки генерации контрольной
-![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshot/generate_settings.png.png)
+
+![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshot/generate_settings.png)
 
 - Учебный план
+
 ![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshots/plan.png)
 
 ## Презентации итераций проекта:  
