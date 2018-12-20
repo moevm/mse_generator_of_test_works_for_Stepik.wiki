@@ -19,7 +19,7 @@
 
 - Настройки генерации контрольной
 
-![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshot/generate_settings.png)
+![](https://github.com/moevm/mse_generator_of_test_works_for_Stepik/blob/dev/doc/screenshots/generate_settings.png)
 
 - Учебный план
 
