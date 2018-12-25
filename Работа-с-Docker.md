@@ -24,7 +24,7 @@
 ## Запуск
 
 1. Команда
-`docker run -p 5000:5000 mse_generator`  
+`docker run -p 5000:5000 mse_generator:latest`  
 Либо, без блокировки терминала:  
 `docker run -d -p 5000:5000 mse_generator:latest`  
 
