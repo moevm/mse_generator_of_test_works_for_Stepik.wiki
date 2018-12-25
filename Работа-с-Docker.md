@@ -24,6 +24,8 @@
 ## Запуск
 
 1. Команда
-`docker run -d -p 5000:5000 --rm mse_generator`
+`docker run -p 5000:5000 mse_generator`  
+Либо, без блокировки терминала:  
+`docker run -d -p 5000:5000 mse_generator:latest`  
 
 2. Приложение находится на **http://localhost:5000**
